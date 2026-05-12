@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "JRPG",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+			"DOTNET_HOST_PATH": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "JRPG Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Test",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Test",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Test",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Shipping",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Shipping",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"Linux",
+					"Shipping",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Test",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Test",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Test",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Shipping",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Shipping",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPG LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPG LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPG",
+					"LinuxArm64",
+					"Shipping",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPGEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"Debug",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPGEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"DebugGame",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"JRPGEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			},
+			{
+				"label": "JRPGEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"JRPGEditor",
+					"Linux",
+					"Development",
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch JRPG (Debug)",
+				"request": "launch",
+				"program": "/mnt/data/Projet_JV/JRPG/Binaries/Linux/UnrealGame-Linux-Debug",
+				"preLaunchTask": "JRPG Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch JRPG (DebugGame)",
+				"request": "launch",
+				"program": "/mnt/data/Projet_JV/JRPG/Binaries/Linux/UnrealGame-Linux-DebugGame",
+				"preLaunchTask": "JRPG Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch JRPG (Development)",
+				"request": "launch",
+				"program": "/mnt/data/Projet_JV/JRPG/Binaries/Linux/UnrealGame",
+				"preLaunchTask": "JRPG Linux Development Build",
+				"args": [
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch JRPG (Test)",
+				"request": "launch",
+				"program": "/mnt/data/Projet_JV/JRPG/Binaries/Linux/UnrealGame-Linux-Test",
+				"preLaunchTask": "JRPG Linux Test Build",
+				"args": [
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch JRPG (Shipping)",
+				"request": "launch",
+				"program": "/mnt/data/Projet_JV/JRPG/Binaries/Linux/UnrealGame-Linux-Shipping",
+				"preLaunchTask": "JRPG Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch JRPGEditor (Debug)",
+				"request": "launch",
+				"program": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "JRPGEditor Linux Debug Build",
+				"args": [
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject"
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch JRPGEditor (DebugGame)",
+				"request": "launch",
+				"program": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "JRPGEditor Linux DebugGame Build",
+				"args": [
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject"
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch JRPGEditor (Development)",
+				"request": "launch",
+				"program": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "JRPGEditor Linux Development Build",
+				"args": [
+					"/mnt/data/Projet_JV/JRPG/JRPG.uproject"
+				],
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/mnt/data/Projet_JV/JRPG/JRPG.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64",
+					"DOTNET_HOST_PATH": "/mnt/data/Linux_Unreal_Engine_5.7.4/Engine/Binaries/ThirdParty/DotNet/8.0.412/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/mnt/data/Linux_Unreal_Engine_5.7.4"
+			}
+		]
+	}
+}
